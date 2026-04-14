@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/monte-final_project/static/css/main.b6d30baf.css",
+    "main.js": "/monte-final_project/static/js/main.28a2f802.js",
+    "index.html": "/monte-final_project/index.html",
+    "main.b6d30baf.css.map": "/monte-final_project/static/css/main.b6d30baf.css.map",
+    "main.28a2f802.js.map": "/monte-final_project/static/js/main.28a2f802.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b6d30baf.css",
+    "static/js/main.28a2f802.js"
+  ]
+}
